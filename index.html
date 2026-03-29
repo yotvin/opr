@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>OPR TV</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1e1e1e; /* gris foncé */
+            color: white;
+        }
+
+        header {
+            background-color: #111;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: #2a2a2a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00bfff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #ccc;
+        }
+
+        .videos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .video-card {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .video-card iframe {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    OPR TV
+</header>
+
+<nav>
+    <a href="#">Accueil</a>
+    <a href="#">Vidéos</a>
+    <a href="#">Actualités</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Bienvenue sur OPR</h1>
+    <p>Ta chaîne d'actualités, gaming et divertissement</p>
+</section>
+
+<section class="videos">
+    <div class="video-card">
+        <iframe height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        <p>Dernière vidéo OPR</p>
+    </div>
+
+    <div class="video-card">
+        <iframe height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        <p>Actu Gaming</p>
+    </div>
+
+    <div class="video-card">
+        <iframe height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        <p>Journal du jour</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 OPR TV - Tous droits réservés
+</footer>
+
+</body>
+</html>
